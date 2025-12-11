@@ -1,0 +1,98 @@
+{
+  "header": {
+    "logo": "Developer"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+ "hero": {
+  "title": "Crafting Digital Experiences",
+  "subtitle": "Junior Frontend Developer passionate about building clean, accessible, and high-performing web interfaces",
+  "description": "I specialize in modern web technologies, focusing on writing clean code and delivering exceptional user experiences. Let’s create something remarkable together.",
+  "cta": "Explore My Work",
+  "contact": "Get in Touch"
+},
+ "about": {
+  "title": "About Me",
+  "intro": "I'm a junior frontend developer passionate about designing beautiful, functional, and responsive web applications. I focus on modern technologies and best practices to build interfaces that users genuinely enjoy.",
+  "experience": "My journey into web development began with a curiosity about how the web works. Today, I’m dedicated to continuous learning and crafting precise, polished implementations.",
+  "skills": "Core Skills",
+  "skillsList": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Responsive Design", "Web Accessibility"],
+  "focus": "My Focus Areas",
+  "focusList": [
+    "Clean, maintainable code",
+    "Accessibility standards (WCAG)",
+    "Responsive design patterns",
+    "Performance optimization",
+    "User-centered design"
+  ]
+},
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "A selection of recent work showcasing my skills in frontend development",
+    "list": [
+      {
+        "id": 1,
+        "title": "YouTube Blogger About Site",
+        "description": "A clean and responsive website showcasing a YouTuber’s profile, content, and social links.",
+        "tags": ["Next.js", "React", "Tailwind CSS", "TypeScript"],
+        "link": "https://umid-uz-agro.netlify.app/",
+        "image": "/public/2025-12-11_09-16-37.png"
+      },
+      {
+        "id": 2,
+        "title": "AnimeFlix",
+        "description": "An online streaming platform to watch movies and anime, featuring a modern responsive design.",
+        "tags": ["React", "Html", "Tailwind CSS"],
+        "link": "https://animeflix-org.netlify.app/",
+        "image": "/public/2025-12-11_09-16-19.png"
+
+      },
+      {
+        "id": 3,
+        "title": "Old Portfolio Website",
+        "description": "My personal responsive portfolio built with Next.js, showcasing my projects and skills.",
+        "tags": ["React", "Next.js", "TypeScript", "Responsive Design"],
+        "link": "https://portfolioo-ptg7f2vfa-ilyosbek-mashrabjonovs-projects.vercel.app/",
+        "image": "/public/2025-12-11_09-17-44.png"
+
+      },
+      {
+        "id": 4,
+        "title": "Login Page with Firebase",
+        "description": "A fully functional login page connected to Firebase, including authentication and user management.",
+        "tags": ["Next.js", "React", "Tailwind CSS", "Firebase", "Authentication"],
+        "link": "https://test-kappa-nine-21.vercel.app",
+        "image": "/public/2025-12-11_09-20-00.png"
+
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's Connect",
+    "subtitle": "I'm always interested in hearing about new projects and opportunities",
+    "message": "Whether you have a question or just want to say hi, feel free to reach out. I'll try my best to get back to you quickly. You can also find me on various social platforms.",
+    "social": "Find Me Online",
+    "socialLinks": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Ilyosbek519"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/mashrabjonovv.44/?__pwa=1#"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/ilyosbek_mashrabjonov"
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "Junior Developer. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

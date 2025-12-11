@@ -1,0 +1,95 @@
+{
+  "header": {
+    "logo": "Dasturchi"
+  },
+  "nav": {
+    "home": "Asosiy",
+    "projects": "Loyihalar",
+    "contact": "Aloqa"
+  },
+  "hero": {
+  "title": "Raqamli Tajribalarni Yaratish",
+  "subtitle": "Toza, qulay va foydalanuvchiga yoqadigan veb-interfeyslar yaratishga ishtiyoq bilan yondashadigan junior dasturchi",
+  "description": "Men zamonaviy veb-texnologiyalarga ixtisoslashganman va har bir loyihada kod sifati va foydalanuvchi tajribasiga alohida e'tibor beraman. Keling, birgalikda ajoyib va funksional loyihalarni yaratamiz.",
+  "cta": "Mening ishlarimni ko'ring",
+  "contact": "Bog'lanish"
+},
+  "about": {
+  "title": "Men haqimda",
+  "intro": "Men foydalanuvchilarni hayratga soladigan, go'zal va ishlashga qulay veb-ilovalarni yaratishga ishtiyoq bilan yondashadigan junior veb-dasturchiman. Zamonaviy texnologiyalar va eng yaxshi amaliyotlarga e'tibor qaratib, javob beruvchi va samarali interfeyslar yarataman.",
+  "experience": "Mening veb-dasturlashdagi sayohatim Internet qanday ishlashiga qiziqishim bilan boshlandi. Endi men doimiy o'rganishga va har bir loyihani mukammal tarzda amalga oshirishga intilaman.",
+  "skills": "Asosiy Mahoratlar",
+  "skillsList": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Javob Beruvchi Dizayn", "Veb Imkoniyatlilik"],
+  "focus": "Nimaga E'tibor Qarataman",
+  "focusList": [
+    "Toza va saqlashga qulay kod",
+    "WCAG imkoniyatlilik standartlari",
+    "Javob beruvchi dizayn naqshlari",
+    "Ishlashning optimalashtirilishi",
+    "Foydalanuvchi tajribalarini mukammal loyihalash"
+  ]
+},
+  "projects": {
+    "title": "Tanlangan Loyihalar",
+  "subtitle": "Yaqinda qilgan ishlarim orqali frontend ko‘nikmalarimni namoyish qiluvchi tanlov",
+  "list": [
+    {
+      "id": 1,
+      "title": "YouTube Bloger Uchun About Sayt",
+      "description": "YouTube blogerining profilini, kontentini va ijtimoiy tarmoqlarini ko‘rsatadigan toza va javob beruvchi sayt.",
+      "tags": ["Next.js", "React", "Tailwind CSS", "TypeScript"],
+      "link": "https://umid-uz-agro.netlify.app/",
+      "image": "/public/2025-12-11_09-16-37.png"
+    },
+    {
+      "id": 2,
+      "title": "AnimeFlix",
+      "description": "Filmlar va animelarni tomosha qilish uchun onlayn platforma, zamonaviy va javob beruvchi dizayn bilan.",
+      "tags": ["React", "Html", "Tailwind CSS"],
+      "link": "https://animeflix-org.netlify.app/",
+      "image": "/public/2025-12-11_09-16-19.png"
+    },
+    {
+      "id": 3,
+      "title": "Eski Portfolio Sayt",
+      "description": "Next.js yordamida yaratilgan shaxsiy javob beruvchi portfolio, mening loyihalarim va ko‘nikmalarimni namoyish qiladi.",
+      "tags": ["React", "Next.js", "TypeScript", "Responsive Design"],
+      "link": "https://portfolioo-ptg7f2vfa-ilyosbek-mashrabjonovs-projects.vercel.app/",
+      "image": "/public/2025-12-11_09-17-44.png"
+    },
+    {
+      "id": 4,
+      "title": "Firebase Bilan Login Sahifa",
+      "description": "Firebase bilan bog‘langan to‘liq ishlaydigan login sahifa, autentifikatsiya va foydalanuvchi boshqaruvi bilan.",
+      "tags": ["Next.js", "React", "Tailwind CSS", "Firebase", "Authentication"],
+      "link": "https://test-kappa-nine-21.vercel.app",
+      "image": "/public/2025-12-11_09-20-00.png"
+    }
+  ]
+},
+  "contact": {
+    "title": "Keling, Bog'lanamiz",
+    "subtitle": "Men doimo yangi loyihalar va imkoniyatlarga qiziqaman",
+    "message": "Agar sizda savollar bo'lsa yoki shunchaki salomlashmoqchi bo'lsangiz, menga xabar bering. Men siz bilan tezda bog'lashga harakat qilaman. Shuningdek, meni turli ijtimoiy platformalarda topishingiz mumkin.",
+    "social": "Menga Onlayn Toping",
+    "socialLinks": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Ilyosbek519"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/mashrabjonovv.44/?__pwa=1#"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/ilyosbek_mashrabjonov"
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "Junior Dasturchi. Barcha huquqlar himoyalangan.",
+    "privacy": "Maxfiylik Siyosati",
+    "terms": "Foydalanish Shartlari"
+  }
+}
